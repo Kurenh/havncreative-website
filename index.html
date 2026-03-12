@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>HavNCreative</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+
+<style>
+
+body{
+background:#fff7fb;
+}
+
+.logo{
+font-size:2.5rem;
+font-weight:bold;
+color:#c79ab5;
+}
+
+.hero{
+text-align:center;
+padding:3rem 1rem;
+}
+
+.category{
+padding:1rem;
+background:white;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+.design-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.design-card{
+background:white;
+padding:10px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.05);
+text-align:center;
+}
+
+.design-card img{
+border-radius:8px;
+}
+
+footer{
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="container-fluid">
+
+<ul>
+<li><strong>HavNCreative</strong></li>
+</ul>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#designs">My Designs</a></li>
+
+<li><a href="#shops">Shops</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#contact" role="button">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<main class="container">
+
+<section id="home">
+
+<div class="hero">
+
+<div class="logo">HavNCreative</div>
+
+<p>Cute Seamless Patterns, Stickers & Digital Art for Creative Projects</p>
+
+</div>
+
+</section>
+
+<section id="designs">
+
+<h2>My Designs</h2>
+
+<p>Browse my latest designs.</p>
+
+<div class="design-grid">
+
+<div class="design-card">
+
+<img src="https://images.unsplash.com/photo-1558655146-d09347e92766" alt="pattern">
+
+<p>Seamless Pattern</p>
+
+</div>
+
+<div class="design-card">
+
+<img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad" alt="stickers">
+
+<p>Sticker Set</p>
+
+</div>
+
+<div class="design-card">
+
+<img src="https://images.unsplash.com/photo-1549887534-1541e9326642" alt="art">
+
+<p>Digital Art</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="shops">
+
+<h2>Shop My Designs</h2>
+
+<a href="https://www.etsy.com/ca/shop/HavNCreative" role="button">
+
+Visit My Etsy Shop
+
+</a>
+
+<a href="https://www.redbubble.com/people/Sweetestshop/shop?asc=u" role="button" class="secondary">
+
+Visit My Redbubble Shop
+
+</a>
+
+</section>
+
+<section id="about">
+
+<h2>About</h2>
+
+<p>
+
+HavNCreative creates cute seamless patterns, digital stickers,
+
+and illustrations designed for planners, crafts, and digital projects.
+
+</p>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<form class="grid">
+
+<input type="text" placeholder="Your name">
+
+<input type="email" placeholder="Your email">
+
+<textarea placeholder="Message"></textarea>
+
+<button onclick="event.preventDefault()">Send</button>
+
+</form>
+
+</section>
+
+</main>
+
+<section aria-label="Subscribe example">
+
+<div class="container">
+
+<article>
+
+<hgroup>
+
+<h2>Subscribe</h2>
+
+<h3>Get updates on new designs</h3>
+
+</hgroup>
+
+<form class="grid">
+
+<input type="text" placeholder="First name">
+
+<input type="email" placeholder="Email">
+
+<button onclick="event.preventDefault()">Subscribe</button>
+
+</form>
+
+</article>
+
+</div>
+
+</section>
+
+<footer class="container">
+
+<small>
+
+© HavNCreative • Etsy • Redbubble
+
+</small>
+
+</footer>
+
+</body>
+
+</html>
